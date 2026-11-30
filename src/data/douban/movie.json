@@ -1,6 +1,148 @@
 [
 	{
 		"charts": [],
+		"comment": "剧情节奏差，演员表演油腻，不如多放几段梁家辉的面部动作表演",
+		"create_time": "2026-11-30 10:57:51",
+		"id": 5001706377,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": {
+			"count": 1,
+			"max": 5,
+			"star_count": 2,
+			"value": 2
+		},
+		"sharing_text": "我的评分：★★ 剧情节奏差，演员表演油腻，不如多放几段梁家辉的面部动作表演 https://www.douban.com/doubanapp/dispatch/movie/37508847 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/37508847/interest/5001706377",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "朱一龙"
+				},
+				{
+					"name": "檀健次"
+				},
+				{
+					"name": "梁家辉"
+				},
+				{
+					"name": "卫诗雅"
+				},
+				{
+					"name": "惠英红"
+				},
+				{
+					"name": "李施嬅"
+				},
+				{
+					"name": "袁富华"
+				},
+				{
+					"name": "倪大红"
+				},
+				{
+					"name": "叶童"
+				},
+				{
+					"name": "黄觉"
+				},
+				{
+					"name": "俞灏明"
+				},
+				{
+					"name": "李治廷"
+				},
+				{
+					"name": "李修贤"
+				},
+				{
+					"name": "张兆辉"
+				},
+				{
+					"name": "林雪"
+				},
+				{
+					"name": "王戈"
+				},
+				{
+					"name": "刘登宇"
+				},
+				{
+					"name": "赵润南"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2026 / 中国大陆 中国香港 / 剧情 犯罪 / 韩延 / 朱一龙 檀健次",
+			"color_scheme": {
+				"_base_color": [
+					0.125,
+					0.4444444444444444,
+					0.10588235294117647
+				],
+				"_avg_color": [
+					0.10752688172043012,
+					0.5166666666666667,
+					0.23529411764705882
+				],
+				"primary_color_light": "72653f",
+				"primary_color_dark": "4c442a",
+				"secondary_color": "f9f8f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/37508847.jpg",
+			"directors": [
+				{
+					"name": "韩延"
+				}
+			],
+			"genres": [
+				"剧情",
+				"犯罪"
+			],
+			"has_linewatch": true,
+			"honor_infos": [],
+			"id": "37508847",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934946788.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934946788.jpg"
+			},
+			"pubdate": [
+				"2026-08-19(中国大陆)"
+			],
+			"rating": {
+				"count": 261375,
+				"max": 10,
+				"star_count": 3.5,
+				"value": 7.1
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/37508847",
+			"subtype": "movie",
+			"title": "空枪",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/37508847",
+			"url": "https://movie.douban.com/subject/37508847/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
+			],
+			"year": "2026"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-11-30 10:57:51"
+	},
+	{
+		"charts": [],
 		"comment": "剧情逻辑不通，节奏也不好，推案情的时候加快，渲染人物又放慢，观感实在是不好",
 		"create_time": "2026-11-18 09:26:45",
 		"id": 4986563527,
