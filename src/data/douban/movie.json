@@ -1,6 +1,137 @@
 [
 	{
 		"charts": [],
+		"comment": "",
+		"create_time": "2026-12-01 01:12:42",
+		"id": 5002400511,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": {
+			"count": 1,
+			"max": 5,
+			"star_count": 5,
+			"value": 5
+		},
+		"sharing_text": "我的评分：★★★★★ https://www.douban.com/doubanapp/dispatch/movie/35811064 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/35811064/interest/5002400511",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "沈腾"
+				},
+				{
+					"name": "蒋奇明"
+				},
+				{
+					"name": "奥马尔·谢里夫"
+				},
+				{
+					"name": "李治廷"
+				},
+				{
+					"name": "谢里夫·萨比"
+				},
+				{
+					"name": "艾哈迈德·塞利姆"
+				},
+				{
+					"name": "法鲁克·穆罕穆德"
+				},
+				{
+					"name": "拉塞尔·希利"
+				},
+				{
+					"name": "奈拉·阿克西姆"
+				},
+				{
+					"name": "卡尔玛·哈齐姆"
+				},
+				{
+					"name": "苇青"
+				},
+				{
+					"name": "张熙唯"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2026 / 中国大陆 / 剧情 战争 / 文牧野 / 沈腾 蒋奇明",
+			"color_scheme": {
+				"_base_color": [
+					0.009523809523809526,
+					0.8433734939759037,
+					0.3254901960784314
+				],
+				"_avg_color": [
+					0.037037037037037014,
+					0.7297297297297297,
+					0.43529411764705883
+				],
+				"primary_color_light": "721711",
+				"primary_color_dark": "4c0f0b",
+				"secondary_color": "f9f5f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/35811064.jpg",
+			"directors": [
+				{
+					"name": "文牧野"
+				}
+			],
+			"genres": [
+				"剧情",
+				"战争"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 1,
+					"title": "华语战争片榜",
+					"uri": "douban://douban.com/subject_collection/ECWUOKOLY?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "35811064",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935109312.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935109312.jpg"
+			},
+			"pubdate": [
+				"2026-08-11(中国大陆)"
+			],
+			"rating": {
+				"count": 843177,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 8.7
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/35811064",
+			"subtype": "movie",
+			"title": "欢迎来龙餐馆",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/35811064",
+			"url": "https://movie.douban.com/subject/35811064/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+			],
+			"year": "2026"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-12-01 01:12:42"
+	},
+	{
+		"charts": [],
 		"comment": "剧情节奏差，演员表演油腻，不如多放几段梁家辉的面部动作表演",
 		"create_time": "2026-11-30 10:57:51",
 		"id": 5001706377,
