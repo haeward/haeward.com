@@ -2,6 +2,167 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-12-12 23:29:05",
+		"id": 4855719501,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": {
+			"count": 1,
+			"max": 5,
+			"star_count": 4,
+			"value": 4
+		},
+		"sharing_text": "我的评分：★★★★ https://www.douban.com/doubanapp/dispatch/movie/36808876 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36808876/interest/4855719501",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "马特·达蒙"
+				},
+				{
+					"name": "汤姆·霍兰德"
+				},
+				{
+					"name": "安妮·海瑟薇"
+				},
+				{
+					"name": "罗伯特·帕丁森"
+				},
+				{
+					"name": "查理兹·塞隆"
+				},
+				{
+					"name": "赞达亚"
+				},
+				{
+					"name": "萨曼莎·莫顿"
+				},
+				{
+					"name": "约翰·雷吉扎莫"
+				},
+				{
+					"name": "露皮塔·尼永奥"
+				},
+				{
+					"name": "艾利奥特·佩吉"
+				},
+				{
+					"name": "米娅·高斯"
+				},
+				{
+					"name": "乔·博恩瑟"
+				},
+				{
+					"name": "希米什·帕特尔"
+				},
+				{
+					"name": "本·萨弗迪"
+				},
+				{
+					"name": "比尔·欧文"
+				},
+				{
+					"name": "李威尹"
+				},
+				{
+					"name": "科里·霍金斯"
+				},
+				{
+					"name": "尼克·塔拉贝"
+				},
+				{
+					"name": "吉米·冈萨雷斯"
+				},
+				{
+					"name": "杰西·加西亚"
+				},
+				{
+					"name": "柯斯莫·贾维斯"
+				},
+				{
+					"name": "瑞恩·赫斯特"
+				},
+				{
+					"name": "特拉维斯·斯科特"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2026 / 美国 加拿大 冰岛 新西兰 摩洛哥 英国 / 动作 历史 奇幻 冒险 / 克里斯托弗·诺兰 / 马特·达蒙 汤姆·霍兰德",
+			"color_scheme": {
+				"_base_color": [
+					0.5539906103286385,
+					0.3060344827586207,
+					0.9098039215686274
+				],
+				"_avg_color": [
+					0.5930232558139535,
+					0.42574257425742573,
+					0.396078431372549
+				],
+				"primary_color_light": "4f6772",
+				"primary_color_dark": "35444c",
+				"secondary_color": "f4f8f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/36808876.jpg",
+			"directors": [
+				{
+					"name": "克里斯托弗·诺兰"
+				}
+			],
+			"genres": [
+				"动作",
+				"历史",
+				"奇幻"
+			],
+			"has_linewatch": false,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 4,
+					"title": "美国历史片榜",
+					"uri": "douban://douban.com/subject_collection/ECK4OGBSA?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "36808876",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933569626.jpg",
+				"normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933569626.jpg"
+			},
+			"pubdate": [
+				"2026-08-14(中国大陆)"
+			],
+			"rating": {
+				"count": 612859,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 8.6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36808876",
+			"subtype": "movie",
+			"title": "奥德赛",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/36808876",
+			"url": "https://movie.douban.com/subject/36808876/",
+			"vendor_desc": "",
+			"vendor_icons": [],
+			"year": "2026"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-12-12 23:29:05"
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-12-11 22:55:06",
 		"id": 5011670050,
 		"is_editable": false,
