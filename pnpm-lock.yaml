@@ -185,7 +185,7 @@ overrides:
   '@tailwindcss/typography>postcss-selector-parser': 7.2.1
   fast-xml-parser: 5.12.1
   lodash: 4.18.1
-  markdownlint>re2js: 2.10.0
+  markdownlint>re2js: 2.11.0
   micromark-extension-math>katex: 0.19.1
 
 packageExtensionsChecksum: sha256-QRbB427jafr2uug/EWFsqEu7c3tQtQOSJcLU8vaXoEA=
@@ -2501,8 +2501,8 @@ packages:
   rc-config-loader@4.2.0:
     resolution: {integrity: sha512-PoQabZw5RBxSW9jJhI1WJ8hpLYCjF4PrkhqkkjXYKRpWTo1cn3ovdXku2spdS79dnD3pT/axXeEUnwbG8qxz9A==}
 
-  re2js@2.10.0:
-    resolution: {integrity: sha512-/P6FNnLbHjXJMRF1dPoZoVTyHvFcuVhbDpzml9DPMlbeErYlZ18GueAaG9GhYhAm/9AN7i7Y6crmDrLX0DeJ4Q==}
+  re2js@2.11.0:
+    resolution: {integrity: sha512-AUEYOZh80ndDTsO4lge/I158J/3DPdBMyl1Al7v01bRbLfbrmTAYY+QzJaNNhNosEyyl0JsPw6aXL/TOCrru0Q==}
     engines: {node: '>=20.0.0'}
 
   readdirp@5.0.0:
@@ -4978,7 +4978,7 @@ snapshots:
       micromark-extension-gfm-table: 2.1.2
       micromark-extension-math: 3.1.0
       micromark-util-types: 2.0.3
-      re2js: 2.10.0
+      re2js: 2.11.0
       string-width: 8.3.0
     transitivePeerDependencies:
       - supports-color
@@ -5593,7 +5593,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  re2js@2.10.0: {}
+  re2js@2.11.0: {}
 
   readdirp@5.0.0: {}
 
