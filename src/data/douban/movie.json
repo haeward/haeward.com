@@ -2,6 +2,362 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-12-28 01:19:41",
+		"id": 5024881928,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": {
+			"count": 1,
+			"max": 5,
+			"star_count": 4,
+			"value": 4
+		},
+		"sharing_text": "我的评分：★★★★ https://www.douban.com/doubanapp/dispatch/movie/37375594 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/37375594/interest/5024881928",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "黄子华"
+				},
+				{
+					"name": "郑秀文"
+				},
+				{
+					"name": "王丹妮"
+				},
+				{
+					"name": "廖子妤"
+				},
+				{
+					"name": "杨伟伦"
+				},
+				{
+					"name": "谢君豪"
+				},
+				{
+					"name": "卢镇业"
+				},
+				{
+					"name": "何启华"
+				},
+				{
+					"name": "杨偲泳"
+				},
+				{
+					"name": "谭旻萱"
+				},
+				{
+					"name": "李芯駖"
+				},
+				{
+					"name": "林熙彤"
+				},
+				{
+					"name": "邓丽英"
+				},
+				{
+					"name": "蔡蕙琪"
+				},
+				{
+					"name": "黄洁琪"
+				},
+				{
+					"name": "赵君瑜"
+				},
+				{
+					"name": "王紫影"
+				},
+				{
+					"name": "黎纪君"
+				},
+				{
+					"name": "董玮"
+				},
+				{
+					"name": "甄懋强"
+				},
+				{
+					"name": "许素莹"
+				},
+				{
+					"name": "张可坚"
+				},
+				{
+					"name": "徐浩昌"
+				},
+				{
+					"name": "陈献略"
+				},
+				{
+					"name": "邱颂伟"
+				},
+				{
+					"name": "苏民峰"
+				},
+				{
+					"name": "麦子云"
+				},
+				{
+					"name": "廖颖琛"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2026 / 中国大陆 中国香港 / 剧情 喜剧 / 吴炜伦 / 黄子华 郑秀文",
+			"color_scheme": {
+				"_base_color": [
+					0.09180790960451979,
+					0.6344086021505376,
+					0.7294117647058823
+				],
+				"_avg_color": [
+					0.08493589743589743,
+					0.6227544910179641,
+					0.6549019607843137
+				],
+				"primary_color_light": "a5763c",
+				"primary_color_dark": "7f5b2e",
+				"secondary_color": "f9f7f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/37375594.jpg",
+			"directors": [
+				{
+					"name": "吴炜伦"
+				}
+			],
+			"genres": [
+				"剧情",
+				"喜剧"
+			],
+			"has_linewatch": false,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 7,
+					"title": "豆瓣2026评分最高华语电影",
+					"uri": "douban://douban.com/subject_collection/ECIFGECAA?type=rank&category=movie&rank_type=year"
+				}
+			],
+			"id": "37375594",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2929673775.jpg",
+				"normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2929673775.jpg"
+			},
+			"pubdate": [
+				"2026-02-20(中国大陆)"
+			],
+			"rating": {
+				"count": 141310,
+				"max": 10,
+				"star_count": 4,
+				"value": 7.6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/37375594",
+			"subtype": "movie",
+			"title": "夜王",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/37375594",
+			"url": "https://movie.douban.com/subject/37375594/",
+			"vendor_desc": "",
+			"vendor_icons": [],
+			"year": "2026"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-12-28 01:19:41"
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-12-27 22:54:28",
+		"id": 5024748707,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": {
+			"count": 1,
+			"max": 5,
+			"star_count": 2,
+			"value": 2
+		},
+		"sharing_text": "我的评分：★★ https://www.douban.com/doubanapp/dispatch/movie/35280899 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/35280899/interest/5024748707",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "肖央"
+				},
+				{
+					"name": "余皑磊"
+				},
+				{
+					"name": "范丞丞"
+				},
+				{
+					"name": "李诚儒"
+				},
+				{
+					"name": "耿乐"
+				},
+				{
+					"name": "杨皓宇"
+				},
+				{
+					"name": "焦刚"
+				},
+				{
+					"name": "石兆琪"
+				},
+				{
+					"name": "李建义"
+				},
+				{
+					"name": "刘欢"
+				},
+				{
+					"name": "张艺凡"
+				},
+				{
+					"name": "苇青"
+				},
+				{
+					"name": "林乐炫"
+				},
+				{
+					"name": "蒋诗萌"
+				},
+				{
+					"name": "丁楠"
+				},
+				{
+					"name": "吴晓亮"
+				},
+				{
+					"name": "万沛鑫"
+				},
+				{
+					"name": "贾青"
+				},
+				{
+					"name": "王亭文"
+				},
+				{
+					"name": "巴多"
+				},
+				{
+					"name": "刘頔"
+				},
+				{
+					"name": "姜峰"
+				},
+				{
+					"name": "邓莎"
+				},
+				{
+					"name": "梁天"
+				},
+				{
+					"name": "王迅"
+				},
+				{
+					"name": "姜卓君"
+				},
+				{
+					"name": "巩金国"
+				},
+				{
+					"name": "戚跡"
+				},
+				{
+					"name": "邵杰睿"
+				},
+				{
+					"name": "朱珠"
+				},
+				{
+					"name": "侯勇"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2024 / 中国大陆 / 喜剧 犯罪 / 五百 / 肖央 余皑磊",
+			"color_scheme": {
+				"_base_color": [
+					0.8333333333333334,
+					0.05405405405405405,
+					0.1450980392156863
+				],
+				"_avg_color": [
+					0,
+					0.09589041095890397,
+					0.28627450980392155
+				],
+				"primary_color_light": "726c72",
+				"primary_color_dark": "4c484c",
+				"secondary_color": "f9f4f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/35280899.jpg",
+			"directors": [
+				{
+					"name": "五百"
+				}
+			],
+			"genres": [
+				"喜剧",
+				"犯罪"
+			],
+			"has_linewatch": true,
+			"honor_infos": [],
+			"id": "35280899",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2907965629.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2907965629.jpg"
+			},
+			"pubdate": [
+				"2024-06-08(中国大陆)"
+			],
+			"rating": {
+				"count": 67240,
+				"max": 10,
+				"star_count": 3,
+				"value": 6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/35280899",
+			"subtype": "movie",
+			"title": "扫黑·决不放弃",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/35280899",
+			"url": "https://movie.douban.com/subject/35280899/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+			],
+			"year": "2024"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-12-27 22:54:28"
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-12-12 23:29:05",
 		"id": 4855719501,
 		"is_editable": false,
