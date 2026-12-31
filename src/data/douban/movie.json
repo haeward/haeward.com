@@ -2,6 +2,182 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-12-31 23:55:32",
+		"id": 5028008239,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": {
+			"count": 1,
+			"max": 5,
+			"star_count": 3,
+			"value": 3
+		},
+		"sharing_text": "我的评分：★★★ https://www.douban.com/doubanapp/dispatch/movie/36752981 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36752981/interest/5028008239",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "王凯"
+				},
+				{
+					"name": "魏超"
+				},
+				{
+					"name": "万昊"
+				},
+				{
+					"name": "李楠"
+				},
+				{
+					"name": "常文涛"
+				},
+				{
+					"name": "唐明冬"
+				},
+				{
+					"name": "严燕生"
+				},
+				{
+					"name": "陈喆"
+				},
+				{
+					"name": "李诗萌"
+				},
+				{
+					"name": "林强"
+				},
+				{
+					"name": "巴赫"
+				},
+				{
+					"name": "卢力峰"
+				},
+				{
+					"name": "白客"
+				},
+				{
+					"name": "郭浩然"
+				},
+				{
+					"name": "胡亚捷"
+				},
+				{
+					"name": "汤水雨"
+				},
+				{
+					"name": "韩乐"
+				},
+				{
+					"name": "栾立胜"
+				},
+				{
+					"name": "李望松"
+				},
+				{
+					"name": "付博文"
+				},
+				{
+					"name": "苗壮"
+				},
+				{
+					"name": "图特哈蒙"
+				},
+				{
+					"name": "张占坤"
+				},
+				{
+					"name": "林兰"
+				},
+				{
+					"name": "齐斯伽"
+				},
+				{
+					"name": "孔天畅"
+				},
+				{
+					"name": "刘若班"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2026 / 中国大陆 / 动画 历史 / 谢君伟 / 王凯 魏超",
+			"color_scheme": {
+				"_base_color": [
+					0.9333333333333333,
+					0.09259259259259253,
+					0.21176470588235294
+				],
+				"_avg_color": [
+					0.025000000000000022,
+					0.23529411764705882,
+					0.3333333333333333
+				],
+				"primary_color_light": "72686c",
+				"primary_color_dark": "4c4548",
+				"secondary_color": "f9f4f6",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/36752981.jpg",
+			"directors": [
+				{
+					"name": "谢君伟"
+				}
+			],
+			"genres": [
+				"动画",
+				"历史"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 6,
+					"title": "豆瓣2026评分最高华语电影",
+					"uri": "douban://douban.com/subject_collection/ECIFGECAA?type=rank&category=movie&rank_type=year"
+				}
+			],
+			"id": "36752981",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936473615.jpg",
+				"normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936473615.jpg"
+			},
+			"pubdate": [
+				"2026-07-10(中国大陆)"
+			],
+			"rating": {
+				"count": 81988,
+				"max": 10,
+				"star_count": 4,
+				"value": 8
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36752981",
+			"subtype": "movie",
+			"title": "三国第一部：争洛阳",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/36752981",
+			"url": "https://movie.douban.com/subject/36752981/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+			],
+			"year": "2026"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-12-31 23:55:32"
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-12-31 09:50:26",
 		"id": 4993784719,
 		"is_editable": false,
