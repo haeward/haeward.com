@@ -2,6 +2,170 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-12-31 09:50:26",
+		"id": 4993784719,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": {
+			"count": 1,
+			"max": 5,
+			"star_count": 5,
+			"value": 5
+		},
+		"sharing_text": "我的评分：★★★★★ https://www.douban.com/doubanapp/dispatch/movie/35669844 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/35669844/interest/4993784719",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "艾拉·珀内尔"
+				},
+				{
+					"name": "海莉·斯坦菲尔德"
+				},
+				{
+					"name": "梁佩诗"
+				},
+				{
+					"name": "凯文·阿历詹卓"
+				},
+				{
+					"name": "哈里·劳埃德"
+				},
+				{
+					"name": "里德·香农"
+				},
+				{
+					"name": "米克·温格特"
+				},
+				{
+					"name": "布雷特·塔克"
+				},
+				{
+					"name": "托克斯·奥拉贡多耶"
+				},
+				{
+					"name": "艾伦·托马斯"
+				},
+				{
+					"name": "JB·布兰科"
+				},
+				{
+					"name": "斯图尔特·斯丘达莫尔"
+				},
+				{
+					"name": "凯蒂·汤森"
+				},
+				{
+					"name": "厄尔·拜伦"
+				},
+				{
+					"name": "阿米拉·万恩"
+				},
+				{
+					"name": "玛拉·朱诺"
+				},
+				{
+					"name": "乔什·基顿"
+				},
+				{
+					"name": "米娅·辛克莱·詹内斯"
+				},
+				{
+					"name": " 伊丽莎白·洛韦"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2024 / 美国 法国 / 剧情 动作 科幻 动画 奇幻 冒险 / 帕斯卡尔·沙吕 阿诺德·德洛德 艾蒂安·马特拉 巴特·莫努里 克里斯特尔·阿布格拉尔 / 艾拉·珀内尔 海莉·斯坦菲尔德",
+			"color_scheme": {
+				"_base_color": [
+					0.5416666666666666,
+					0.2962962962962963,
+					0.10588235294117647
+				],
+				"_avg_color": [
+					0.4444444444444444,
+					0.125,
+					0.18823529411764706
+				],
+				"primary_color_light": "506a72",
+				"primary_color_dark": "35464c",
+				"secondary_color": "f4f8f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/35669844.jpg",
+			"directors": [
+				{
+					"name": "帕斯卡尔·沙吕"
+				},
+				{
+					"name": "阿诺德·德洛德"
+				},
+				{
+					"name": "艾蒂安·马特拉"
+				},
+				{
+					"name": "巴特·莫努里"
+				},
+				{
+					"name": "克里斯特尔·阿布格拉尔"
+				}
+			],
+			"genres": [
+				"剧情",
+				"动作",
+				"科幻"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "tv",
+					"rank": 10,
+					"title": "豆瓣2024评分最高动画剧集",
+					"uri": "douban://douban.com/subject_collection/ECHQ7SAPY?type=rank&category=movie&rank_type=year"
+				}
+			],
+			"id": "35669844",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2913171099.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2913171099.jpg"
+			},
+			"pubdate": [
+				"2024-11-09(美国/中国大陆)"
+			],
+			"rating": {
+				"count": 104127,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 8.6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/35669844",
+			"subtype": "tv",
+			"title": "英雄联盟：双城之战 第二季",
+			"type": "tv",
+			"uri": "douban://douban.com/tv/35669844",
+			"url": "https://movie.douban.com/subject/35669844/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+			],
+			"year": "2024"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-12-31 09:50:26"
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-12-28 01:19:41",
 		"id": 5024881928,
 		"is_editable": false,
